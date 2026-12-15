@@ -629,7 +629,7 @@ export const images = {
   amenities_alt5: "Townhouse-style living at La Prada Place Apartment Homes",
 
   amenities_alt6:
-    "Covered carports and private garages at La Prada Place Apartment Homes",
+    "Reserved Parking & Carports at La Prada Place Apartment Homes",
 
   // ==============================
   // FLOOR PLAN IMAGES
@@ -976,7 +976,7 @@ export const homePageConfig = {
     },
 
     {
-      title: "Covered Carports & Private Garages",
+      title: "Reserved Parking & Carports",
       tag: "PARKING & CONVENIENCE",
       img: images.amenities6,
       alt: images.amenities_alt6,
@@ -988,7 +988,7 @@ export const homePageConfig = {
     "Wood-Burning Fireplaces*",
     "Full-Size W/D Connections",
     "Private Patios & Balconies",
-    "Reserved Covered Parking",
+    "Reserved Parking",
     "24-Hour Emergency Maintenance",
     "Close to DART Bus Line",
   ],

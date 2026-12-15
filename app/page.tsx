@@ -168,8 +168,8 @@ export default function Home() {
       "Townhouse-Style Living":
         "Experience the comfort and character of townhouse-style living with spacious layouts designed to provide a welcoming sense of privacy and home.",
 
-      "Covered Carports & Private Garages":
-        "Enjoy convenient parking options with covered carports and private garages, providing added protection and easy access close to your home.",
+      "Reserved Parking & Carports":
+        "Enjoy the convenience of dedicated parking spaces, covered carports, and private garages. Keep your vehicle protected from the elements while enjoying easy, convenient access just steps from your home.",
     };
 
     return descriptions[title] ?? "";
